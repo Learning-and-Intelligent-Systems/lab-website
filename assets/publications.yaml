@@ -7,6 +7,14 @@
 #   links                               extra links: [{label: Video, url: https://...}]
 # Authors whose names match someone in assets/people (by name or aliases) are linked automatically.
 
+- key: kaelbling2026noexit
+  type: article
+  title: 'No Exit: Proving Path-Planning Infeasibility'
+  author: [Kaelbling, L]
+  journal: Journal of Misguided Results
+  year: 2026
+  volume: 27
+
 - key: ye2026energy
   type: inproceedings
   title: Energy-Based Policy Orchestration
